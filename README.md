@@ -14,11 +14,11 @@ The final Power BI report contains two pages: Business Overview and RFM Analysis
 
 ### Business Overview
 
-![Business Overview](Screenshots/Business_Overview.png)
+![Overview](Screenshots/Overview.png)
 
 ### RFM Analysis
 
-![RFM Analysis](Screenshots/RFM_Analysis.png)
+![RFM Analysis](Screenshots/RFM%20Analysis.png)
 
 ## Dataset
 
